@@ -1,0 +1,30 @@
+<view class="container-full">
+  <view class="background-effects"></view>
+
+  <view class="card glass">
+    <view class="header">
+      <text class="title">✨ 致亲爱的张雪娟 ✨</text>
+      <text class="subtitle">遇见你，是银河赠予我的糖。</text>
+    </view>
+
+    <view class="content">
+      <view class="poem">
+        <text>在每一个晨曦微露的早晨，\n我都想第一个对你说早安。\n在每一个星河滚烫的夜晚，\n我都想把梦里的温柔分你一半。\n\n世界枯燥无味，\n唯有你，绚烂多彩。\n\n张雪娟，做我女朋友好吗？</text>
+      </view>
+    </view>
+
+    <view class="actions">
+      <button class="btn btn-primary" bindtap="onYesClick">我愿意 ❤</button>
+      <button class="btn btn-secondary" style="{{noBtnStyle}}" catch:touchstart="moveNoButton" catch:tap="moveNoButton">不愿意 💔</button>
+    </view>
+  </view>
+
+  <!-- Modal -->
+  <view class="modal {{showModal ? '' : 'hidden'}}">
+    <view class="modal-content glass">
+      <view class="modal-title">💖 太好了！ 💖</view>
+      <text class="modal-text">我的世界因为你的点头，\n瞬间开出了漫山遍野的花。\n余生请多指教，我的女孩，张雪娟。</text>
+      <view class="heart-animation">❤️</view>
+    </view>
+  </view>
+</view>
